@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoe Haven</title>
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        /* Top Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #333;
+            color: #fff;
+            padding: 12px 6px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar li {
+            margin: 0 15px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #ffcc00;
+        }
+
+        .brand {
+            font-size: 24px;
+            font-weight: bold;
+            font-family: 'Georgia', serif;
+            color: #ffcc00;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: url('https://media.istockphoto.com/id/938463764/photo/fits-perfect.jpg?s=1024x1024&w=is&k=20&c=Zmp3vglmHNM6SXRcFNEArUx1afDE8eeRrs8Piem412Y=') no-repeat center center/cover;
+            color: #fff;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            max-width: 600px;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 60px 20px;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+        .products, .reviews, .contact {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .products .product-item, .reviews .review-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: #fff;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-radius: 5px;
+        }
+
+        .product-item img, .review-item img {
+            max-width: 100px;
+            margin-right: 20px;
+        }
+
+        .product-info, .review-info {
+            flex: 1;
+        }
+
+        /* Contact Form */
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact form input, .contact form textarea, .contact form button {
+            margin-bottom: 20px;
+            padding: 10px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact form button {
+            background-color: #333;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .contact form button:hover {
+            background-color: #ffcc00;
+            color: #333;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .product-item, .review-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .navbar ul {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="brand">Shoe Haven</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to Shoe Haven</h1>
+        <p>Step into style and comfort with our curated collection of premium footwear. Designed for every walk of life.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>Shoe Haven is your ultimate destination for high-quality, stylish footwear. Whether you're looking for casual sneakers, elegant formal shoes, or durable sportswear, we have something for everyone.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section products">
+        <h2>Our Products</h2>
+        <div class="product-item">
+            <img src="https://source.unsplash.com/100x100/?sneakers" alt="Sneakers">
+            <div class="product-info">
+                <h3>Stylish Sneakers</h3>
+                <p>Comfortable and trendy sneakers for everyday wear.</p>
+                <p><strong>Price: $50</strong></p>
+            </div>
+        </div>
+        <div class="product-item">
+            <img src="https://source.unsplash.com/100x100/?formal-shoes" alt="Formal Shoes">
+            <div class="product-info">
+                <h3>Elegant Formal Shoes</h3>
+                <p>Perfect for office wear and formal occasions.</p>
+                <p><strong>Price: $75</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <h2>Customer Reviews</h2>
+        <div class="review-item">
+            <img src="https://source.unsplash.com/100x100/?person" alt="Customer">
+            <div class="review-info">
+                <h3>John Doe</h3>
+                <p>"Absolutely love the quality and comfort of these shoes! Highly recommended."</p>
+            </div>
+        </div>
+        <div class="review-item">
+            <img src="https://source.unsplash.com/100x100/?person" alt="Customer">
+            <div class="review-info">
+                <h3>Jane Smith</h3>
+                <p>"Great variety and amazing customer service. Will shop again!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</body>
+</html>
